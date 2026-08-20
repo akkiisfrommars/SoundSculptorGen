@@ -1,0 +1,3 @@
+# No external dependencies required for this minimal example.
+# If you were to add audio playback (e.g., using PyAudio or soundfile),
+# you would list them here.
